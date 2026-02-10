@@ -1,0 +1,25 @@
+{
+  "tool_name": "git",
+  "version": "2.40.0",
+  "learned_at": "2024-01-15T10:30:00Z",
+  "updated_at": "2024-01-15T10:30:00Z",
+  "subcommands": [
+    "init",
+    "clone",
+    "add",
+    "commit",
+    "push",
+    "pull",
+    "branch",
+    "merge",
+    "rebase",
+    "log",
+    "status",
+    "remote",
+    "tag",
+    "config",
+    "diff"
+  ],
+  "total_commands": 15,
+  "file_size": 15234
+}

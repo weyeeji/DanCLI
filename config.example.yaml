@@ -1,0 +1,30 @@
+# DanCLI 配置示例
+# 复制此文件为 config.yaml 并填入你的 API 配置
+
+version: "1.0"
+
+llm:
+  provider: openai
+  api_base_url: https://api.openai.com/v1
+  api_key: sk-your-api-key-here
+  model_name: gpt-4
+  temperature: 0.3
+  timeout: 120
+  max_tokens: 4096
+
+# 数据目录配置
+data_dir: ~/.dancli
+skills_dir: ~/.dancli/skills
+history_file: ~/.dancli/history.json
+
+# 应用设置
+auto_save_history: true
+max_history_entries: 1000
+theme: dark
+
+# 安全设置
+security:
+  confirm_dangerous_commands: true
+  sandbox_enabled: false
+  allowed_commands: []
+  blocked_commands: []
